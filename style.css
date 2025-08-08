@@ -1,0 +1,243 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    overflow: hidden;
+}
+
+h1 {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: white;
+    text-align: center;
+    padding: 30px;
+    margin: 0;
+    font-size: 2.5em;
+}
+
+h3 {
+    color: #333;
+    margin-bottom: 15px;
+    font-size: 1.3em;
+}
+
+.controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 30px;
+    background: #f8f9fa;
+    border-bottom: 1px solid #dee2e6;
+    align-items: end;
+}
+
+.control-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.control-group label {
+    font-weight: bold;
+    margin-bottom: 5px;
+    color: #555;
+}
+
+.control-group input {
+    padding: 8px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    width: 80px;
+}
+
+button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.controls button {
+    background: #007bff;
+    color: white;
+}
+
+.controls button:hover {
+    background: #0056b3;
+}
+
+.matrices-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    padding: 30px;
+}
+
+.matrix-section {
+    background: #f8f9fa;
+    padding: 20px;
+    border-radius: 10px;
+    border: 1px solid #dee2e6;
+}
+
+.matrix-input {
+    display: grid;
+    gap: 5px;
+    margin-bottom: 15px;
+}
+
+.matrix-input input {
+    width: 60px;
+    height: 40px;
+    text-align: center;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.matrix-input input:focus {
+    outline: none;
+    border-color: #007bff;
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.3);
+}
+
+.matrix-section button {
+    background: #28a745;
+    color: white;
+    margin-right: 10px;
+    margin-bottom: 5px;
+}
+
+.matrix-section button:hover {
+    background: #1e7e34;
+}
+
+.operations {
+    padding: 30px;
+    background: #f8f9fa;
+    border-top: 1px solid #dee2e6;
+    border-bottom: 1px solid #dee2e6;
+}
+
+.operation-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+}
+
+.operation-buttons button {
+    background: #6f42c1;
+    color: white;
+    font-size: 14px;
+}
+
+.operation-buttons button:hover {
+    background: #5a2d91;
+}
+
+.result-section {
+    padding: 30px;
+    background: white;
+}
+
+.result-section h3 {
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.result-matrix {
+    display: grid;
+    gap: 5px;
+    margin: 20px 0;
+    justify-content: center;
+}
+
+.result-matrix input {
+    width: 80px;
+    height: 50px;
+    text-align: center;
+    border: 1px solid #007bff;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: bold;
+    background: #f8f9fa;
+}
+
+.result-text {
+    font-size: 18px;
+    font-weight: bold;
+    color: #28a745;
+    text-align: center;
+    padding: 20px;
+    background: #f8f9fa;
+    border-radius: 10px;
+    margin: 10px 0;
+}
+
+.error {
+    color: #dc3545;
+    background: #f8d7da;
+    border: 1px solid #f5c6cb;
+}
+
+.info-section {
+    padding: 30px;
+    background: #f8f9fa;
+    border-top: 1px solid #dee2e6;
+}
+
+.info-section ul {
+    list-style-type: none;
+    padding-left: 0;
+}
+
+.info-section li {
+    padding: 5px 0;
+    color: #555;
+}
+
+.info-section li:before {
+    content: "• ";
+    color: #007bff;
+    font-weight: bold;
+}
+
+@media (max-width: 768px) {
+    .matrices-container {
+        grid-template-columns: 1fr;
+    }
+    
+    .controls {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    
+    .operation-buttons {
+        flex-direction: column;
+    }
+    
+    .operation-buttons button {
+        width: 100%;
+    }
+}

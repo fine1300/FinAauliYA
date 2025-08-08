@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kalkulator Matriks</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Kalkulator Matriks</h1>
+        
+        <div class="controls">
+            <div class="control-group">
+                <label for="rows1">Baris Matriks A:</label>
+                <input type="number" id="rows1" min="1" max="10" value="3">
+            </div>
+            <div class="control-group">
+                <label for="cols1">Kolom Matriks A:</label>
+                <input type="number" id="cols1" min="1" max="10" value="3">
+            </div>
+            <div class="control-group">
+                <label for="rows2">Baris Matriks B:</label>
+                <input type="number" id="rows2" min="1" max="10" value="3">
+            </div>
+            <div class="control-group">
+                <label for="cols2">Kolom Matriks B:</label>
+                <input type="number" id="cols2" min="1" max="10" value="3">
+            </div>
+            <button onclick="generateMatrices()">Generate Matriks</button>
+            <button onclick="clearAll()">Clear All</button>
+        </div>
+
+        <div class="matrices-container">
+            <div class="matrix-section">
+                <h3>Matriks A</h3>
+                <div id="matrixA" class="matrix-input"></div>
+                <button onclick="fillRandom('A')">Isi Random</button>
+                <button onclick="clearMatrix('A')">Clear</button>
+            </div>
+
+            <div class="matrix-section">
+                <h3>Matriks B</h3>
+                <div id="matrixB" class="matrix-input"></div>
+                <button onclick="fillRandom('B')">Isi Random</button>
+                <button onclick="clearMatrix('B')">Clear</button>
+            </div>
+        </div>
+
+        <div class="operations">
+            <h3>Operasi Dasar</h3>
+            <div class="operation-buttons">
+                <button onclick="performOperation('add')">A + B</button>
+                <button onclick="performOperation('subtract')">A - B</button>
+                <button onclick="performOperation('multiply')">A × B</button>
+                <button onclick="performOperation('divide')">A ÷ B (A × B⁻¹)</button>
+                <button onclick="performOperation('elementwiseMultiply')">A ⊙ B</button>
+                <button onclick="performOperation('elementwiseDivide')">A ⊘ B</button>
+            </div>
+            
+            <h3>Operasi Lanjutan</h3>
+            <div class="operation-buttons">
+                <button onclick="performOperation('transposeA')">Transpose A</button>
+                <button onclick="performOperation('transposeB')">Transpose B</button>
+                <button onclick="performOperation('determinantA')">Determinan A</button>
+                <button onclick="performOperation('determinantB')">Determinan B</button>
+                <button onclick="performOperation('inverseA')">Invers A</button>
+                <button onclick="performOperation('inverseB')">Invers B</button>
+            </div>
+            
+            <h3>Sistem Persamaan</h3>
+            <div class="operation-buttons">
+                <button onclick="performOperation('solveAX')">Selesaikan AX = B</button>
+                <button onclick="performOperation('solveXB')">Selesaikan XA = B</button>
+            </div>
+        </div>
+
+        <div id="result" class="result-section">
+            <h3>Hasil</h3>
+            <div id="resultContent"></div>
+        </div>
+
+        <div class="info-section">
+            <h3>Petunjuk</h3>
+            <ul>
+                <li>Masukkan ukuran matriks dan klik "Generate Matriks"</li>
+                <li>Isi nilai-nilai matriks atau gunakan "Isi Random"</li>
+                <li>Pilih operasi yang diinginkan</li>
+                <li>Hasil akan muncul di bagian bawah</li>
+            </ul>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
